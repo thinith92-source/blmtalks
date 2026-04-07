@@ -1,0 +1,40 @@
+{
+  "name": "BLMTalks",
+  "short_name": "BLMTalks",
+  "description": "Your ultimate study hub — lesson notes, past papers, blog articles & video lectures.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d1a",
+  "theme_color": "#0a0f1e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Lesson Notes",
+      "short_name": "Notes",
+      "url": "./#notes",
+      "description": "Access lesson notes"
+    },
+    {
+      "name": "Past Papers",
+      "short_name": "Papers",
+      "url": "./#papers",
+      "description": "Access past papers"
+    }
+  ]
+}
